@@ -1098,8 +1098,8 @@ export default function Home() {
         {page === "login" && (
           <section className="authPage">
             <div className="authCard">
-              <p className="tag">PlantMate Account</p>
-              <h1>로그인</h1>
+              <p className="tag">Naver Account</p>
+              <h1>네이버 로그인</h1>
               <p>
                 네이버 계정으로 내 반려식물 기록과 커뮤니티 기능을 사용할 수
                 있어요.
